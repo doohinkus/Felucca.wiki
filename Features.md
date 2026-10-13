@@ -6,7 +6,7 @@
   8 voices shared between them. ALGORITHM selects the track on every page
 - **Sequencer:** 64 steps per track with chords, ties, accent, slide, per-step chance, velocity and ratchets
   (a step played 2, 3 or 4 times in its length); **conditions** (a step that plays on loop 1 of 2, 4 of 4 …, or only
-  with **FILL** held, GLO + E4); a piano roll of the steps, where KNOB 3 sets a note's length; a drum grid (white keys =
+  with **FILL** held, GLO + E4); a piano roll of the steps, where KNOB 3 sets a note's length (1.6: it follows the play position when the pattern is longer than one screen); a drum grid (white keys =
   steps, black keys = lanes); **SEQ > DETAIL**: the cursor step's chance, ratchet, nudge and velocity on the four
   knobs, drawn as lanes over the steps; automation: recording of knob moves per step (an automation icon marks the cards it
   drives); live loop recording with overdub; step recording at the cursor (REC on SEQ > STEP while stopped), one
