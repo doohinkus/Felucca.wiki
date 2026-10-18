@@ -1,1 +1,1 @@
-[Felucca on GitHub](https://github.com/hugelton/Felucca) · Free software, [GPL-3.0-only](https://github.com/hugelton/Felucca/blob/main/LICENSE) · Copyright (C) 2026 Leo Kuroshita, Hügelton Instruments
+[Felucca on GitHub](https://github.com/doohinkus/Felucca) · Free software, [GPL-3.0-only](https://github.com/doohinkus/Felucca/blob/main/LICENSE) · Copyright (C) 2026 Leo Kuroshita, Hügelton Instruments

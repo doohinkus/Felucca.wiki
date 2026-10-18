@@ -1,8 +1,8 @@
 # Felucca
 
-[![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](https://github.com/hugelton/Felucca/blob/main/LICENSE)
+[![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](https://github.com/doohinkus/Felucca/blob/main/LICENSE)
 
-![Felucca 1.0](https://raw.githubusercontent.com/hugelton/Felucca/main/docs/felucca-1.0.png)
+![Felucca: the ANALOG ACID sound's home page](https://raw.githubusercontent.com/doohinkus/Felucca/main/docs/felucca-banana.gif)
 
 Multi-engine synthesizer firmware for the M-VAVE FM-1 (current release: 1.6). This wiki holds the full manual that used to live in the README.
 
@@ -19,4 +19,4 @@ Multi-engine synthesizer firmware for the M-VAVE FM-1 (current release: 1.6). Th
 - [[Upgrading from 1.1.5|Upgrading-from-1.1.5]]
 - [[Troubleshooting|Troubleshooting]]
 
-Bugs: [Issues](https://github.com/hugelton/Felucca/issues) · Ideas: [Discussions](https://github.com/hugelton/Felucca/discussions)
+Bugs: [Issues](https://github.com/doohinkus/Felucca/issues) · Ideas: [Discussions](https://github.com/doohinkus/Felucca/discussions)

@@ -1,6 +1,6 @@
 # Controls
 
-![FM-1 controls with Felucca](https://raw.githubusercontent.com/hugelton/Felucca/main/docs/controls.jpg)
+![FM-1 controls with Felucca](https://raw.githubusercontent.com/doohinkus/Felucca/main/docs/controls.jpg)
 
 - Tap a page button for its page, again for the next; HOME returns home. Page buttons act when let go
 - Hold FX, GLO, SCL, EDIT, REC or SEQ for its quick layer; hold SAVE to undo, HOME for the menu; hold LFO and turn a

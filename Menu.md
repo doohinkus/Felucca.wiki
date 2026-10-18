@@ -13,7 +13,7 @@ way as from the menu, in the same tabs.
 - **COLOR:** the palette. GREY (grayscale, called MONO up to 1.0.1), GREEN, AMBER, ICE, VIOLET, ROSE,
   PAPER (light), HI-CON (high contrast), NIGHT (the 0.9 look: true black, green-tinted text) and MONO
   (black and white). 1.6: **CUSTOM** while one is stored: five colours (BG, SURF, TEXT, THEME, ACCENT) set in the
-  [web editor](https://hugelton.github.io/Felucca/webapp/editor/) under Settings > Custom palette (a live preview on the
+  [web editor](https://doohinkus.github.io/Felucca/webapp/editor/) under Settings > Custom palette (a live preview on the
   FM-1); the rest of the colours are derived from them. Part of the settings, not of projects. Hard to read colours get
   a warning in the editor, nothing more; hold HOME for the menu and COLOR (the first row of DISPLAY) takes you back to a
   built-in palette
