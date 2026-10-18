@@ -7,13 +7,13 @@ no extra hardware is needed. Installing is at your own risk: M-VAVE's updater or
 projects saved by 1.4 or later do not open on 1.1.5.x. Going back from 1.6 to 1.5 or 1.5.1? Read
 [⚠ New in 1.6](Release-Notes#new-in-16) first: a project with conditional steps does not open there. Going back from 1.5.x to
 1.4.1? Read [⚠ New in 1.5](Release-Notes#new-in-15) first: projects saved by 1.5 do not open on 1.2 to 1.4.1. Want to look around first?
-[Try it in your browser](https://doohinkus.github.io/Felucca/webapp/editor/), no FM-1 needed.
+[Try it in your browser](https://doohinkus.github.io/Felucca/webapp/try/), no FM-1 needed.
 
 Multi-engine synthesizer firmware for the M-VAVE FM-1. Please report what you find in
 [Issues](https://github.com/doohinkus/Felucca/issues).
 
 - Install: [web installer](https://doohinkus.github.io/Felucca/) (Chrome or Edge, USB), or `tools/fm1_install.py` from a terminal
-- Try: [Felucca in your browser](https://doohinkus.github.io/Felucca/webapp/editor/): the same firmware compiled to
+- Try: [Felucca in your browser](https://doohinkus.github.io/Felucca/webapp/try/): the same firmware compiled to
   WebAssembly, with the panel on screen (mouse, touch, computer keyboard, Web MIDI in)
 - Editor: [web editor](https://doohinkus.github.io/Felucca/webapp/editor/); its upstream development is at
   [hugelton/Felucca-WebApp](https://github.com/hugelton/Felucca-WebApp)
